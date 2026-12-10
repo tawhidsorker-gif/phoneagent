@@ -57,9 +57,3 @@ Need help with setup, API configuration, or support? Reach out through any of th
 * **Email:** [t25338774@gmail.com](mailto:t25338774@gmail.com)
 
 ---
-
-<div align="center">
-
-[![Itachi Gaming Ai](https://img.shields.io/badge/Itachi%20Gaming%20Ai-Download-16A34A?style=for-the-badge&logo=android&logoColor=white)](https://github.com/tawhidsorker-gif/phoneagent/releases/tag/V1.0.0) download new released
-
-</div>
