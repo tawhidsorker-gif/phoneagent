@@ -7,7 +7,7 @@
 
 Created by **Tawhid Sarkar**
 
-[![Itachi Gaming Ai](https://img.shields.io/badge/Itachi%20Gaming%20Ai-Download-7C3AED?style=for-the-badge&logo=android&logoColor=white)](https://github.com/tawhidsorker-gif/phoneagent/releases/tag/V1.0.0) download new released
+[![Itachi Gaming Ai](https://img.shields.io/badge/Itachi%20Gaming%20Ai-Download-7C3AED?style=for-the-badge&logo=android&logoColor=white)](https://github.com/tawhidsorker-gif/phoneagent/releases/tag/V1.0.1) download new released
 
 </div>
 
