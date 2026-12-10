@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/tawhidsorker-gif/phoneagent/main/logo.jpg" alt="Itachi Gaming Ai Logo" width="140" />
+<img src="https://raw.githubusercontent.com/tawhidsorker-gif/phoneagent/main/logo.jpg" alt="Itachi Gaming Ai Logo" width="240" />
 
 # Itachi Gaming Ai
 **Permission-Based Phone Control via Accessibility, Q&A, Image Generation & Upcoming Video Generation**
 
 Created by **Tawhid Sarkar**
 
-[![Itachi Gaming Ai](https://img.shields.io/badge/Download-Itachi%20Gaming%20Ai-7C3AED?style=for-the-badge&logo=android&logoColor=white)](https://github.com/tawhidsorker-gif/phoneagent/blob/main/AI%20MODELS/Itachi%20Gaming%20Ai.apk?raw=true)
+[![Itachi Gaming Ai](https://img.shields.io/badge/Download-Itachi%20Gaming%20Ai-7C3AED?style=for-the-badge&logo=android&logoColor=white)](https://github.com/tawhidsorker-gif/phoneagent/releases/download/v1.0.0/Itachi.Gaming.Ai.apk)
 
 </div>
 
@@ -42,7 +42,7 @@ To run the full capabilities of **Itachi Gaming Ai**, configure the following AP
 
 ## Installation & Permissions
 
-1. Click the **Itachi Gaming Ai** download button below to download the `.apk` file.
+1. Click the **Itachi Gaming Ai** download button below to download the `.apk` file from GitHub Releases.
 2. Enable **Install unknown apps** for your browser or file manager in Android settings and install the application.
 3. Open **Itachi Gaming Ai**, enter your **Gemini**, **Cloudflare**, and **Pollinations** API keys, and grant **Accessibility** permission if you want permission-based phone control.
 
@@ -60,6 +60,6 @@ Need help with setup, API configuration, or support? Reach out through any of th
 
 <div align="center">
 
-[![Itachi Gaming Ai](https://img.shields.io/badge/Itachi%20Gaming%20Ai-Download%20APK-16A34A?style=for-the-badge&logo=android&logoColor=white)](https://github.com/tawhidsorker-gif/phoneagent/blob/main/AI%20MODELS/Itachi%20Gaming%20Ai.apk?raw=true)
+[![Itachi Gaming Ai](https://img.shields.io/badge/Itachi%20Gaming%20Ai-Download%20APK-16A34A?style=for-the-badge&logo=android&logoColor=white)](https://github.com/tawhidsorker-gif/phoneagent/releases/download/v1.0.0/Itachi.Gaming.Ai.apk)
 
 </div>
