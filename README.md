@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="./logo.jpg" alt="Itachi Gaming Ai Logo" width="140" style="border-radius: 16px;" />
+<img src="https://raw.githubusercontent.com/tawhidsorker-gif/phoneagent/main/logo.jpg" alt="Itachi Gaming Ai Logo" width="140" />
 
 # Itachi Gaming Ai
 **Permission-Based Phone Control via Accessibility, Q&A, Image Generation & Upcoming Video Generation**
 
 Created by **Tawhid Sarkar**
 
-[![Itachi Gaming Ai](https://img.shields.io/badge/Download-Itachi%20Gaming%20Ai-7C3AED?style=for-the-badge&logo=android&logoColor=white)](https://raw.githubusercontent.com/tawhidsorker-gif/phoneagent/main/AI%20MODELS/Itachi%20Gaming%20Ai.apk)
+[![Itachi Gaming Ai](https://img.shields.io/badge/Download-Itachi%20Gaming%20Ai-7C3AED?style=for-the-badge&logo=android&logoColor=white)](https://github.com/tawhidsorker-gif/phoneagent/blob/main/AI%20MODELS/Itachi%20Gaming%20Ai.apk?raw=true)
 
 </div>
 
@@ -60,8 +60,6 @@ Need help with setup, API configuration, or support? Reach out through any of th
 
 <div align="center">
 
-<a href="https://raw.githubusercontent.com/tawhidsorker-gif/phoneagent/main/AI%20MODELS/Itachi%20Gaming%20Ai.apk">
-  <img src="https://img.shields.io/badge/Itachi%20Gaming%20Ai-Download%20APK-16A34A?style=for-the-badge&logo=android&logoColor=white" alt="Itachi Gaming Ai" />
-</a>
+[![Itachi Gaming Ai](https://img.shields.io/badge/Itachi%20Gaming%20Ai-Download%20APK-16A34A?style=for-the-badge&logo=android&logoColor=white)](https://github.com/tawhidsorker-gif/phoneagent/blob/main/AI%20MODELS/Itachi%20Gaming%20Ai.apk?raw=true)
 
 </div>
