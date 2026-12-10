@@ -1,9 +1,5 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/tawhidsorker-gif/phoneagent/main/bg.jpg" alt="Itachi Gaming Ai Banner" width="100%" />
-
-<br />
-
 <img src="https://raw.githubusercontent.com/tawhidsorker-gif/phoneagent/main/logo.jpg" alt="Itachi Gaming Ai Logo" width="240" />
 
 # Itachi Gaming Ai
@@ -46,7 +42,7 @@ To run the full capabilities of **Itachi Gaming Ai**, configure the following AP
 
 ## Installation & Permissions
 
-1. Click the **Itachi Gaming Ai** download button above to open the release page and download the `.apk` file.
+1. Click the **Itachi Gaming Ai** download button below to open the release page and download the `.apk` file.
 2. Enable **Install unknown apps** for your browser or file manager in Android settings and install the application.
 3. Open **Itachi Gaming Ai**, enter your **Gemini**, **Cloudflare**, and **Pollinations** API keys, and grant **Accessibility** permission if you want permission-based phone control.
 
@@ -59,3 +55,11 @@ Need help with setup, API configuration, or support? Reach out through any of th
 * **Developer:** Tawhid Sarkar
 * **Website / Contact:** [tawhid.cc.cc](https://tawhid.cc.cc)
 * **Email:** [t25338774@gmail.com](mailto:t25338774@gmail.com)
+
+---
+
+<div align="center">
+
+[![Itachi Gaming Ai](https://img.shields.io/badge/Itachi%20Gaming%20Ai-Download-16A34A?style=for-the-badge&logo=android&logoColor=white)](https://github.com/tawhidsorker-gif/phoneagent/releases/tag/V1.0.0) download new released
+
+</div>
