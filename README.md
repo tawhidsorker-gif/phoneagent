@@ -34,15 +34,15 @@ To run the full capabilities of **Itachi Gaming Ai**, configure the following AP
 
 | API Service | Purpose | Status |
 | :--- | :--- | :--- |
-| **Gemini API Key** | Core intelligence, reasoning, and question answering | Required |
-| **Cloudflare API Key** | Cloud routing, edge processing, and service integration | Required |
-| **Pollinations API Key** | Media and image generation workflows | Required |
+| **Gemini API Key** | Core intelligence, reasoning, and question answering | [Required](https://aistudio.google.com/apikey) |
+| **Cloudflare API Key** | Cloud routing, edge processing, and service integration | [Required](https://dash.cloudflare.com/profile/api-tokens) |
+| **Pollinations API Key** | Media and image generation workflows | [Required](https://pollinations.ai) |
 
 ---
 
 ## Installation & Permissions
 
-1. Click the **Itachi Gaming Ai** download button below to open the release page and download the `.apk` file.
+1. Click the **Itachi Gaming Ai** download button above to open the release page and download the `.apk` file.
 2. Enable **Install unknown apps** for your browser or file manager in Android settings and install the application.
 3. Open **Itachi Gaming Ai**, enter your **Gemini**, **Cloudflare**, and **Pollinations** API keys, and grant **Accessibility** permission if you want permission-based phone control.
 
@@ -55,5 +55,3 @@ Need help with setup, API configuration, or support? Reach out through any of th
 * **Developer:** Tawhid Sarkar
 * **Website / Contact:** [tawhid.cc.cc](https://tawhid.cc.cc)
 * **Email:** [t25338774@gmail.com](mailto:t25338774@gmail.com)
-
----
